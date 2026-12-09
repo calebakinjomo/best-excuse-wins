@@ -5,7 +5,7 @@ The line is hard-coded: the program is deterministic and produces
 byte-identical output on every run.
 """
 
-LINE = "I finished it on time — in my head, which unfortunately has no submit button."
+LINE = "I did finish it on time — in my head, which has no submit button."
 
 
 def main():
